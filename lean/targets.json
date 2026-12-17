@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-011542-B5C1-BalancedSixColoringsForceRainbowFourCliques",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "caf81ba56a12c3a1d505ffd590655c903760f1fe5284f72430f198dd4d39163b",
+      "source": {
+        "revision": "9e4f97e6096688f625007e2ccbf5e8389b57800c",
+        "path": "README.md",
+        "sha256": "3f6ab2abd0b7138bccc41021b46094ba2a3d39b9f7f863daf278525da72cec8f",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Erdős (1996), page 9, Problem 6, paragraph beginning “The other unsolved problem states”, rainbow four-vertex clique clause.",
+        "prior_credit": "Clemen and Wagner answered this clause in the negative in Theorem 1.2. Their construction on thirteen vertices alone supplies a counterexample."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every positive integer $t$, does every balanced six-coloring of the edges of $K_{12t+1}$ contain a rainbow copy of $K_4$? The six edges among the four chosen vertices must have pairwise distinct colors.",
+          "title": "Does every balanced six-coloring of a complete graph contain a rainbow four-vertex clique?",
+          "value": "This target captures the separately answerable clique clause. A single balanced colouring on thirteen vertices suffices to refute it."
+        },
+        "zh": {
+          "statement": "对每个正整数 $t$，完全图 $K_{12t+1}$ 的每种平衡六色边染色是否都含有 $K_4$ 的彩虹副本？所选四个顶点之间的六条边的颜色须两两不同。",
+          "title": "完全图的每种平衡六色边染色都含有彩虹四阶完全图吗？",
+          "value": "这个目标固定可单独回答的完全图分句。一个十三顶点的平衡染色反例即可否定该命题。"
+        }
+      }
+    }
+  }
 }
